@@ -1,5 +1,5 @@
 // Gestar Seguro: funciona sem internet depois da primeira abertura.
-const CACHE = "gestar-seguro-v3";
+const CACHE = "gestar-seguro-v4";
 const CORE = ["./", "./index.html", "./apple-touch-icon.png.png", "./video.mp4"];
 
 self.addEventListener("install", e => {
